@@ -1,0 +1,4 @@
+Copyright (c) 2026 Rec-Overy. All rights reserved.
+
+You may run the launcher and view this source code for reference.
+You Cant copy, modify, distribute, sublicense, or create derivative works from it without written permission from the copyright holder.
